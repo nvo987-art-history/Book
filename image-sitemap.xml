@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://books.nvo987.us</loc>
+    <image:image>
+      <image:loc>https://books.nvo987.us/images/book-01.jpg</image:loc>
+      <image:title>Color as a Generative Principle in the Work of Sonia Delaunay book cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://books.nvo987.us/images/book-02.jpg</image:loc>
+      <image:title>[Book Title] book cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://books.nvo987.us/images/book-03.jpg</image:loc>
+      <image:title>[Book Title] book cover</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://books.nvo987.us/images/book-04.jpg</image:loc>
+      <image:title>[Book Title] book cover</image:title>
+    </image:image>
+  </url>
+</urlset>
